@@ -1,0 +1,3 @@
+sms.PhoneNumberFormAuthenticator
+sms.SmsCodeAuthenticator
+sms.TelegramPhoneNumberFormAuthenticator
